@@ -29,13 +29,29 @@
 
                         <div class="mb-3">
                             <label class="form-label">Course</label>
-                            <input type="text" name="course" class="form-control" required>
+                              <select id="course" name="course" class="form-select" required>
+                            <option value="" disabled selected>Select your course</option>
+                            <option value="computer_science">Computer Science</option>
+                            <option value="business_administration">Business Administration</option>
+                            <option value="engineering">Engineering</option>
+                            <option value="arts">Arts</option>
+                            <option value="medicine">Medicine</option>
+                        </select>
                         </div>
 
                         <div class="mb-3">
                             <label class="form-label">Age</label>
                             <input type="number" name="age" class="form-control" required>
                         </div>
+
+                           <div class="mb-3">
+                            <label class="form-label" for="gender">Gender</label>
+                            <select id="gender" name="gender" class="form-select" required>
+                            <option value="" disabled selected>Select your gender</option>
+                            <option value="female">Female</option>
+                            <option value="male">Male</option>
+                            </select>
+                           </div>
 
                         <div class="mb-3">
                             <label class="form-label">Email</label>
