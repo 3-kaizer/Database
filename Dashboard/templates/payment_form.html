@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Payment Form</h3>
+    {% if error %}
+        <div style="color: red; padding: 10px; background-color: #ffebee; border-radius: 4px; margin-bottom: 15px;">
+            {{ error }}
+        </div>
+    {% endif %}
+    <form action="" method="POST">
+        {% csrf_token %}
+        <div class="mb-3">
+              <label for="phone" class="form-label">
+                phone number</label>
+             <input
+             type="text"
+             name="phone"
+             class="form-control"
+             placeholder="2547XXXXXXXX"
+             required>
+        </div>
+
+        <div class="mb-3">
+            <label for="amount" class="form-label">
+                Amount</label>
+            <input
+             type="text" 
+             name="amount" 
+             class="form-control" 
+             placeholder="Enter amount"
+             min="1"
+             required>
+        </div>
+
+    <div class="mb-3">
+        <button type="submit" class="btn btn-success">
+            Pay Now
+        </button>
+    </div>
+    </form>
+
+</body>
+</html>

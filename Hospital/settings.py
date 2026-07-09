@@ -37,7 +37,9 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'Dashboard'
+    'Dashboard',
+    'django_daraja',
+    
 ]
 
 MIDDLEWARE = [
@@ -124,3 +126,15 @@ STATICFILES_DIRS = [
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+LOGIN_URL = 'login'
+LOGIN_REDIRECT_URL = 'dashboard'
+
+MPESA_ENVIRONMENT = "sandbox"
+MPESA_CONSUMER_KEY = "FnTmOV00jVES5ocpNYRsf9vmZGMq0ZCxLyGgGIFGDfO43Lc3"
+MPESA_CONSUMER_SECRET = "o5sd93SjTens0FfKZZqJWLTGAk5pIuqSj3A9OolGn9FqB7BN8ArBKEI6NCkivHVn"
+MPESA_EXPRESS_SHORTCODE = "174379"
+MPESA_PASSKEY = "bfb279f9aa9bdbcf158e97dd71a467cd2e0c893059b10f78e6b72ada1ed2c919"
+MPESA_INITIATOR_USERNAME = "testapi"
+MPESA_INITIATOR_SECURITY_CREDENTIALS = "Safaricom123!!"
+MPESA_SHORTCODE = "174379"
+MPESA_SHORTCODE_TYPE = "paybill"
